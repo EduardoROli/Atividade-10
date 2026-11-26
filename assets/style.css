@@ -1,17 +1,34 @@
+@font-face {
+    font-family:Karla ;
+    src: url(../assets/fonte/Karla-VariableFont_wght.ttf);
+}
+
+
 header{
     background-color:rgb(255, 255, 115);
     color: black;
+    font-family: Karla;
+    img{
+        width: 120px;
+    }
 
     
 }
 
 .form-label{
     color: black;
+    font-family: Karla;
    
 }
 
 .form-control{
-    color: balck;
+    color: black;
+    font-family: Karla;
+}
+
+.form-text{
+    color: black;
+    font-family: Karla;
 }
 
 .container{
@@ -24,4 +41,15 @@ header{
     border-radius: 17px;
     
     
+}
+
+.btn-solid{
+    background-color: rgb(255, 255, 115);
+    border: rgb(199, 199, 18);
+    font-family: Karla;
+}
+
+footer{
+    margin: 0;
+    background-color: rgb(255, 255, 115);
 }
