@@ -1,0 +1,27 @@
+header{
+    background-color:rgb(255, 255, 115);
+    color: black;
+
+    
+}
+
+.form-label{
+    color: black;
+   
+}
+
+.form-control{
+    color: balck;
+}
+
+.container{
+    padding: 45px;
+    background: linear-gradient(to bottom right), rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    border-radius: 17px;
+    
+    
+}
