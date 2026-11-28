@@ -1,9 +1,11 @@
 @font-face {
     font-family:Karla ;
-    src: url(../assets/fonte/Karla-VariableFont_wght.ttf);
+    src: url("../assets/fonte/Karla-VariableFont_wght.ttf");
 }
 
-
+body{
+    background-image: url("imagem/fundo.jpg");
+}
 header{
     background-color:rgb(255, 255, 115);
     color: black;
@@ -14,6 +16,8 @@ header{
 
     
 }
+
+
 
 .form-label{
     color: black;
@@ -39,6 +43,7 @@ header{
     border: 1px solid rgba(255,255,255,0.25);
     box-shadow: 0 4px 30px rgba(0,0,0,0.1);
     border-radius: 17px;
+    background-color: white;
     
     
 }
@@ -50,6 +55,9 @@ header{
 }
 
 footer{
-    margin: 0;
     background-color: rgb(255, 255, 115);
+    
+}
+.img-1{
+    height: 70px;
 }
