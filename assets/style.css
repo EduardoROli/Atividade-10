@@ -50,14 +50,49 @@ header{
 
 .btn-solid{
     background-color: rgb(255, 255, 115);
-    border: rgb(199, 199, 18);
+    border:rgb(199, 199, 18);
     font-family: Karla;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-solid:hover{
+    background-color: rgb(225, 225, 65);
+    border-color: rgb(170, 170, 15);
+
 }
 
 footer{
     background-color: rgb(255, 255, 115);
     
 }
-.img-1{
-    height: 70px;
+
+.w-8{
+    padding-left: 40px;
+}
+.text{
+    font-family: Karla;
+    color: black;
+}
+
+.p{
+    padding-right: 55px;
+
+}
+
+.p2{
+    padding-top: 38px;
+}
+.logos{
+    padding-right: 75px;
+}
+.whats{
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+}
+
+.insta{
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
 }
