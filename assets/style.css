@@ -96,3 +96,44 @@ footer{
     width: 40px;
     cursor: pointer;
 }
+
+@media screen and (max-width: 768px) {
+    .col-6{
+        width: 88%;
+    }
+
+    footer{
+        padding-bottom: 25%;
+        img{
+            height: 70px;
+        }
+    }
+    .w-8{
+        padding-left: 0;
+    }
+
+    .mb-0{
+        font-size: 14px;
+    }
+
+    .mb-2{ 
+        padding-left: 10px;
+        font-size: 14px;
+        padding-right: 0;
+    }
+    .logos{
+        height: 14px;
+        padding-right: 10px;
+    }
+    .whats{
+        height: 30px;
+        width: 30px;
+    }
+    .insta{
+        height: 30px;
+        width: 30px;
+    }
+    .p2{
+        font-size: 14px;
+    }
+}
