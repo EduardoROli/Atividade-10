@@ -23,11 +23,11 @@
     
             <div class="form-field">
                 <label for="fieldText" class="form-label">Nome*</label>
-                <input type="text" class="form-control bg-white" id="fieldText" placeholder="Digite seu nome...">
+                <input type="text" id="inname" class="form-control bg-white" id="fieldText" placeholder="Digite seu nome...">
             </div>
             <div class="form-field">
                 <label for="fieldText" class="form-label">Endereço de email*</label>
-                <input type="email" class="form-control bg-white" id="fieldText" placeholder="nome@exemplo.com">
+                <input type="email" id="inemail" class="form-control bg-white" id="fieldText" placeholder="nome@exemplo.com">
                 <div class="form-text">
                     Nunca compartilharemos seu e-mail com mais ninguém.
                 </div>
@@ -36,15 +36,15 @@
             
             <div class="form-field">
                 <label for="fieldText" class="form-label">Senha*</label>
-                <input type="password" class="form-control bg-white" id="fieldText" placeholder="Digite sua senha...">
+                <input type="password" id="insenha" class="form-control bg-white" id="fieldText" placeholder="Digite sua senha...">
             </div>
         
             <div class="form-field">
-                <label for="fieldText" class="form-label">Confirme Senha*</label>
-                <input type="password" class="form-control bg-white" id="fieldText" placeholder="Confirme sua senha...">
+                <label for="fieldText" class="form-label">Confirme sua senha*</label>
+                <input type="password" id="inconfirm" class="form-control bg-white" id="fieldText" placeholder="Confirme sua senha...">
             </div>
         
-            <button type="button" class="btn-solid theme-primary">Cadastrar-se</button>
+            <button onclick="cadastro()" type="button" class="btn-solid theme-primary">Cadastrar-se</button>
         </div>
     </main>
 
