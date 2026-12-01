@@ -1,12 +1,11 @@
 
-
 function cadastro() {
     var email = document.getElementById("inemail").value.trim();
     var senha = document.getElementById("insenha").value.trim();
     var nome = document.getElementById("inname").value.trim();
     var confirme = document.getElementById("inconfirm").value.trim();
 
-    if (email == "" || senha == "" || nome == "") {
+    if (email === "" || senha === "" || nome === "") {
         alert("Dados inseridos inválidos.");
         return;
         
@@ -33,13 +32,13 @@ function cadastro() {
     }
 
     listaUsers.push(user);
+
+    localStorage.setItem("dadosUser", JSON.stringify(listaUsers));
+
     alert("Dados enviados com sucesso!");
 
-
-
-    document.getElementById("inemail").value= "";
+    document.getElementById("inemail").value = "";
     document.getElementById("insenha").value = "";
     document.getElementById("inname").value = "";
     document.getElementById("inconfirm").value = "";
-    
 }
